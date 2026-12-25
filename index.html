@@ -165,8 +165,8 @@
   .lesson-section p { font-size: 13.5px; line-height: 1.55; color: var(--text); }
 
   .topic-list { list-style: none; }
-  .topic-list li { font-size: 13.5px; color: var(--text); padding: 5px 0; display: flex; align-items: center; gap: 8px; }
-  .topic-list li::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--sage); flex-shrink: 0; }
+  .topic-list li { font-size: 13.5px; color: var(--text); padding: 5px 0; display: flex; align-items: flex-start; gap: 8px; }
+  .topic-list li::before { content: ""; margin-top: calc(0.5lh - 3px); width: 6px; height: 6px; border-radius: 50%; background: var(--sage); flex-shrink: 0; }
 
   .material-link { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: #2A6A8A; font-weight: 600; background: var(--blue-light); border: 1px solid var(--blue); border-radius: 10px; padding: 5px 12px; margin: 3px 4px 3px 0; text-decoration: none; transition: background 0.15s; }
   .material-link:hover { background: #DCF0F8; }
@@ -263,16 +263,16 @@
       <!-- SUBSCRIPTION -->
       <div class="sub-card">
         <div class="sub-card-head">🎟 Абонемент</div>
-        <div class="sub-row">Оплаченных уроков: <span>1</span></div>
+        <div class="sub-row">Оплаченных уроков: <span>2</span></div>
       </div>
 
       <!-- SCHEDULE -->
       <div class="sched-card">
-        <div class="sched-head">📅 Ближайшие уроки</div>
+        <div class="sched-head">📅 Ближайший урок</div>
         <div class="sched-item">
           <div class="sched-dot"></div>
-          <div class="sched-day">Четверг</div>
-          <div class="sched-time">24 декабря, 11:00 МСК</div>
+          <div class="sched-day">Вторник</div>
+          <div class="sched-time">29 декабря, 11:00 МСК</div>
         </div>
         <div class="sched-time" style="margin-top:8px;font-size:12px">Время каждого урока согласовываем заранее</div>
       </div>
@@ -867,10 +867,52 @@
               <div class="hw-block">
                 <div class="hw-block-title">&#9999;&#65039; Домашнее задание</div>
                 <div class="hw-item">
-                  <div class="hw-status todo">!</div>
+                  <div class="hw-status done">&#10003;</div>
                   <div>
                     <div class="hw-task">Сделать задания: артикли в истории про день рождения Джинни, нужен ли артикль, глаголы в правильной форме</div>
                     <a class="hw-link" href="https://alinaparam.github.io/mariahmw/articles-gg-hw.html" target="_blank">&#128214; Открыть задания</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="lesson-item">
+            <div class="lesson-item-head" onclick="toggleLesson(this)">
+              <div class="lesson-title">Ginny &amp; Georgia: Lost in Wellsbury. Как объяснить дорогу</div>
+              <div class="lesson-date-badge">25 декабря</div>
+              <div class="chevron">&#9660;</div>
+            </div>
+            <div class="lesson-body">
+              <div class="lesson-section">
+                <div class="lesson-section-label">Что делали на уроке</div>
+                <ul class="topic-list">
+                  <li>Разогрелись на быстрых вопросах и повторили артикли в заданиях по истории семьи Миллеров</li>
+                  <li>Разобрали дорожные знаки и команды: Go straight, turn left, turn right, cross the street</li>
+                  <li>По карте Уэллсбери объясняли, где кафе, банк и школа. Сравнили next to, near, between и opposite</li>
+                  <li>Учились называть улицу и ориентир: on Main Street, along Main Street, at the bank, into Oak Street</li>
+                  <li>Спрашивали, есть ли поблизости аптека или магазины: Is there…? Are there…? Отвечали с there is и there are</li>
+                  <li>Слушали указания от стартовой звёздочки и определяли, куда пришли. Разобрали голосовое Джорджии с рождественского рынка</li>
+                  <li>Повторяли фразы за диктором и тренировались объяснять дорогу вслух</li>
+                </ul>
+              </div>
+              <div class="lesson-section">
+                <div class="lesson-section-label">Материалы урока</div>
+                <a class="material-link" href="https://alinaparam.github.io/mariahmw/materials/wellsbury-guide.html" target="_blank">🗺 Памятка с картинками · улицы, предлоги и there is / there are</a>
+              </div>
+              <div class="hw-block">
+                <div class="hw-block-title">✏️ Домашнее задание</div>
+                <div class="hw-item">
+                  <div class="hw-status todo">!</div>
+                  <div>
+                    <div class="hw-task">Выбрать слова по картинкам, пройти три маршрута по аудио и собрать фразы для туриста</div>
+                    <a class="hw-link" href="https://alinaparam.github.io/mariahmw/wellsbury-hw.html" target="_blank">📖 Открыть задания</a>
+                  </div>
+                </div>
+                <div class="hw-item">
+                  <div class="hw-status todo">!</div>
+                  <div>
+                    <div class="hw-task">Повторить фразы про дорогу в словаре</div>
+                    <a class="hw-link" href="https://alinaparam.github.io/words/masha/" target="_blank">📚 Мои слова</a>
                   </div>
                 </div>
               </div>
@@ -910,8 +952,8 @@
         </div>
         <div class="month-stats active" id="stats-december">
           <div class="stat-row">
-            <div class="stat-box"><div class="sv">6</div><div class="sl">Уроков</div></div>
-            <div class="stat-box"><div class="sv">5/6</div><div class="sl">Домашек</div></div>
+            <div class="stat-box"><div class="sv">7</div><div class="sl">Уроков</div></div>
+            <div class="stat-box"><div class="sv">6/7</div><div class="sl">Домашек</div></div>
           </div>
         </div>
       </div>
